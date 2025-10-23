@@ -1,0 +1,16 @@
+.container{
+    border: 5px dotted blue;
+    padding: 10px;
+    margin-top: 200px;
+}
+.row{
+    border: 5px solid black;
+    height: 100px;
+    padding: 10px;
+    margin: 0;
+}
+.col, .col-3, .col-4{
+    border: 5px dotted red;
+    height: 100%;
+    margin: 0;
+}
